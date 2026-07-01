@@ -1,0 +1,71 @@
+/* Reset básico */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo da página */
+body{
+    background: linear-gradient(#0f5f87, #9fb9cd);
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 100vh;
+}
+
+/* Caixa principal */
+.container{
+    width: 90%;
+    max-width: 600px;
+
+    background: #0f5f87;
+    backdrop-filter: blur(10px);
+
+    padding: 40px;
+    border-radius: 20px;
+
+    text-align: center;
+
+    box-shadow: 0 15px 40px rgba(0,0,0,.35);
+}
+
+/* Título */
+h1{
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+/* Texto */
+p{
+    font-size: 1.2rem;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* MENSAGEM NO FINAL DO TEXTO, COR AMARELO PARA DAR DESTAQUE NA CAIXA*/
+.mensagem{
+    color: #FFD54F;
+    font-weight: bold;
+}
+
+/* Responsividade */
+@media (max-width:600px){
+
+    h1{
+        font-size: 2rem;
+    }
+
+    p{
+        font-size: 1rem;
+    }
+
+    .container{
+        padding: 30px;
+    }
+
+}
